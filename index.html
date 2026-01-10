@@ -40,11 +40,6 @@
             text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
         }
 
-        .header .aws-logo {
-            font-size: 1.2em;
-            color: var(--primary);
-            font-weight: bold;
-        }
 
         .container {
             max-width: 1200px;
@@ -83,11 +78,6 @@
             color: white;
         }
 
-        .status-badge.running {
-            background: var(--warning);
-            color: white;
-            animation: pulse 2s infinite;
-        }
 
         @keyframes pulse {
             0%, 100% { opacity: 1; }
@@ -148,15 +138,6 @@
             color: #155724;
         }
 
-        .stage-status.in-progress {
-            background: #fff3cd;
-            color: #856404;
-        }
-
-        .stage-status.pending {
-            background: #e2e3e5;
-            color: #383d41;
-        }
 
         .aws-services {
             background: white;
@@ -320,8 +301,7 @@
 </head>
 <body>
     <div class="header">
-        <h1>🚀 CI/CD Pipeline Dashboard</h1>
-        <p class="aws-logo">Powered by AWS ☁️</p>
+        <h1>CI/CD Pipeline Dashboard</h1>
     </div>
 
     <div class="container">
@@ -332,6 +312,7 @@
                 <div class="status-badge success">
                     <div class="pulse-dot"></div>
                     <span>Build Réussi</span>
+                    <span>Pipeline Réussi</span>
                 </div>
             </div>
 
