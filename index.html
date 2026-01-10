@@ -311,11 +311,11 @@
                 <h2>État du Pipeline</h2>
                 <div class="status-badge success">
                     <div class="pulse-dot"></div>
-                    <span>Build Réussi</span>
+                    <span>Build réussi</span>
                 </div>
                 <div class="status-badge success">
                     <div class="pulse-dot"></div>
-                    <span>Pipeline Réussi</span>
+                    <span>Pipeline réussi</span>
                 </div>
             </div>
 
@@ -442,14 +442,13 @@
     <script>
         function updateTime() {
             const now = new Date();
-            const timeString = now.toLocaleString('fr-FR', {
+            document.getElementById('deploy-time').textContent = now.toLocaleString('fr-FR', {
                 year: 'numeric',
                 month: 'long',
                 day: 'numeric',
                 hour: '2-digit',
                 minute: '2-digit'
             });
-            document.getElementById('deploy-time').textContent = timeString;
         }
 
         function toggleLogs() {
